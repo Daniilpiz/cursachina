@@ -1,0 +1,10 @@
+# ninja log v7
+46	335	8178281681932519	CMakeFiles/bfs_parallel.dir/src/bfs_sequential.cpp.obj	db0751c32471957e
+19	324	8178274178370865	CMakeFiles/bfs_parallel.dir/src/graph.cpp.obj	f54d17da210050ec
+26	611	8178274178438476	CMakeFiles/bfs_parallel.dir/src/graph_generators.cpp.obj	27c01bbb3e66f56f
+50	681	8178274178678627	CMakeFiles/bfs_parallel.dir/src/bfs_pool.cpp.obj	2a5742e204a88124
+39	506	8178280804616094	CMakeFiles/bfs_parallel.dir/src/benchmark.cpp.obj	c299fdcd79100020
+21	520	8178279657618744	CMakeFiles/bfs_parallel.dir/src/bfs_dynamic.cpp.obj	5e79938fad84dfe0
+15	546	8178279657561425	CMakeFiles/bfs_parallel.dir/src/bfs_static.cpp.obj	a442b3b6a59480f7
+7	586	8178279657432535	CMakeFiles/bfs_parallel.dir/src/main.cpp.obj	d49a80ccca9f4661
+336	477	8178281684813166	bfs_parallel.exe	497f75bc723a52fe

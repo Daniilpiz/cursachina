@@ -1,0 +1,3 @@
+C:/Users/Даниил/OneDrive/Desktop/ТП/cursachina/build/CMakeFiles/bfs_parallel.dir
+C:/Users/Даниил/OneDrive/Desktop/ТП/cursachina/build/CMakeFiles/edit_cache.dir
+C:/Users/Даниил/OneDrive/Desktop/ТП/cursachina/build/CMakeFiles/rebuild_cache.dir
